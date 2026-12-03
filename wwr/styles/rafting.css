@@ -5,6 +5,9 @@
     --accent2-color: #e9c46a;
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
+    --white-color: #fff;
+    --form-border: #eee;
+
 }
 
 header {
@@ -60,7 +63,7 @@ body {
 header,
 main,
 footer {
-    width: 840px;
+    width: 950px;
     margin: 0 auto;
 }
 
@@ -100,7 +103,7 @@ article {
     text-align: center;
     opacity: 0.7;
     background-color: var(--accent1-color);
-    color: #fff;
+    color: var(--white-color)
 }
 
 .hero article img {
@@ -252,19 +255,19 @@ footer p {
 }
 
 .contact-form-section form {
-    width: 140%;
-    max-width: 650px;
-    margin: auto;
+    width: 120%;
+    max-width: 460px;
+    margin: 0;
     padding: 1rem;
     border: 1px solid black;
     border-radius: 0.5rem;
-    background-color: #eee;
+    background-color: var(--form-border);
     display: grid;
 }
 
 .contact-form-section fieldset {
     display: grid;
-    gap: 0.5;
+    gap: 0.5rem;
     margin: 1rem;
     border: 1px solid black;
     padding: 1rem;
@@ -321,7 +324,7 @@ footer p {
 .contact-form-section button {
     margin: 1rem;
     background-color: var(--accent1-color);
-    color: #fff;
+    color: var(--white-color);
     border: 1px solid black;
     border-radius: 0.5rem;
     padding: 0.75rem;
