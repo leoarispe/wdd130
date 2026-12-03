@@ -13,6 +13,7 @@ header {
     display: grid;
     grid-template-columns: 150px 1fr;
     align-items: center;
+    border: 1px solid black;
 }
 
 header img {
@@ -91,7 +92,7 @@ article {
     height: auto;
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -170,6 +171,7 @@ footer {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
+    border: 1px solid black;
 
 }
 
@@ -182,4 +184,189 @@ footer p {
 .socialmedia img {
     width: 35px;
     height: 35px;
+}
+
+/* Contact Us*/
+
+.contact-information-section {
+    text-align: center;
+    margin: 16px;
+    padding: 15px;
+}
+
+.contact-information-section h1 {
+    position: static;
+    background-color: transparent;
+    color: var(--primary-color);
+    opacity: 1;
+    margin: 10px;
+}
+
+.contact-information-section p {
+    margin: 8px;
+    padding: 2px;
+}
+
+.contact-information-section h2 {
+    text-align: center;
+    margin: 15px;
+}
+
+.contact-information-section iframe {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: 350px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+    margin: 16px;
+}
+
+.contact-layout section {
+    margin: 0;
+}
+
+.contact-map h2,
+.contact-form-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: 1px solid black;
+}
+
+.contact-form-section {
+    margin: 16px;
+    padding: 10px;
+}
+
+.contact-form-section form {
+    width: 140%;
+    max-width: 650px;
+    margin: auto;
+    padding: 1rem;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    background-color: #eee;
+    display: grid;
+}
+
+.contact-form-section fieldset {
+    display: grid;
+    gap: 0.5;
+    margin: 1rem;
+    border: 1px solid black;
+    padding: 1rem;
+}
+
+.contact-form-section legend {
+    padding: 0.5rem;
+    color: var(--accent1-color);
+    font-size: 1.5rem;
+}
+
+.contact-information-section label,
+.contact-form-section input,
+.contact-form-section button,
+.contact-form-section textarea {
+    font-family: var(--body-font);
+}
+
+.contact-form-section label {
+    text-align: left;
+    padding-right: 0;
+}
+
+.contact-form-section input,
+.contact-form-section textarea {
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+
+.contact-form-section input[type="checkbox"],
+.contact-form-section input[type="radio"] {
+    width: 20px;
+    height: 20px;
+}
+
+.contact-form-section textarea {
+    width: 100%;
+}
+
+.contact-form-section .form-item {
+    display: grid;
+    align-items: center;
+}
+
+.contact-form-section .label-wide {
+    grid-template-columns: auto 1fr;
+    margin: 0.5rem 0;
+}
+
+.contact-form-section .label-narrow {
+    grid-template-columns: 1fr 2fr;
+}
+
+.contact-form-section button {
+    margin: 1rem;
+    background-color: var(--accent1-color);
+    color: #fff;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.contact-form-section button:hover,
+.contact-form-section button:focus-visible {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.service {
+    margin: 0;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.service h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.service-gallery {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.service-gallery figure {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+}
+
+.service-gallery img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.service-gallery figcaption {
+    margin: 10px;
+    padding: 5px;
 }
