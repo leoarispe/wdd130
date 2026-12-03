@@ -363,7 +363,7 @@ footer p {
 }
 
 .service-gallery img {
-    display: center;
+    display: block;
     width: 80%;
     height: 230px;
     object-fit: cover;
